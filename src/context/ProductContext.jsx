@@ -4,6 +4,7 @@ import axios from "axios";
 // create context
 export const ProductContext = createContext();
 
+
 // Provider context
 export const ProductProvider = ({ children }) => {
   const [products, setProducts] = useState([]);
